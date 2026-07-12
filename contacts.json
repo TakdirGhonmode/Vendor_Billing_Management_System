@@ -1,0 +1,27 @@
+{
+    "contacts": [
+        {
+            "id": 1,
+            "name": "Anmol",
+            "company": "Google",
+            "email": "anmoljagtap@gmail.com",
+            "phone": "8843993254",
+            "category": "Partner"
+        },
+        {
+            "name": "Takdir",
+            "company": "InternPe",
+            "email": "takdirghonmod@gmail.com",
+            "phone": "8843983424",
+            "category": "Vendor"
+        },
+        {
+            "id": 3,
+            "name": "Tanmay Satdeve",
+            "company": "TCS",
+            "email": "tanmaysatdeve21@gmail.com",
+            "phone": "7755334453",
+            "category": "Partner"
+        }
+    ]
+}
